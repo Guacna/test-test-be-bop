@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>be-BOP Espaces</title>
+  <style>
+    /* ── Dynamic button styles ── */
+
+    /* All clickable <a> elements get a smooth transition base */
+    a {
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    /* Grow-on-click animation */
+    @keyframes btn-pop {
+      0%   { transform: scale(1); }
+      40%  { transform: scale(1.12); }
+      70%  { transform: scale(1.06); }
+      100% { transform: scale(1); }
+    }
+
+    /* Class added by JS on click */
+    .btn-clicking {
+      animation: btn-pop 0.35s ease forwards;
+    }
+
+    /* Hover lift for the fixed CTA button */
+    .btn-fixed:hover {
+      transform: translateX(-4px) scale(1.04);
+      box-shadow: -6px 6px 28px rgba(13, 34, 71, 0.6);
+    }
+
+    /* Hover lift for the inline CTA button */
+    .btn-contact:hover {
+      transform: scale(1.06);
+      box-shadow: 0 6px 24px rgba(13, 34, 71, 0.35);
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<div style="position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 9999;">
+  <a class="btn-fixed"
+     style="display: flex; align-items: center; gap: 10px; background: linear-gradient(160deg, #1a3a6c, #2563a8); color: #ffffff; text-decoration: none; font-weight: 800; font-size: 14px; padding: 14px 20px; border-radius: 12px 0 0 12px; box-shadow: -4px 4px 20px rgba(13,34,71,0.45); white-space: nowrap;"
+     href="https://be-bop.io/get-started-diy">&nbsp;cr&eacute;er mon be-BOP&nbsp;</a>
+</div>
+
+<div style="background: linear-gradient(160deg, #0d2247 0%, #1a3a6c 40%, #2563a8 80%, #4a90d9 100%); border-radius: 20px; padding: 70px 50px; text-align: center; margin-bottom: 10px;">
+  <p style="color: #b8d8ee; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; font-weight: 600; margin-bottom: 12px;">be-BOP Espaces</p>
+  <h1 style="color: #ffffff; font-size: 52px; font-weight: 900; margin: 0 0 16px 0; line-height: 1.05; letter-spacing: -1px;">R&eacute;servez votre salle</h1>
+  <div style="width: 80px; height: 4px; background: linear-gradient(90deg, #cce4f5, #4a90d9); border-radius: 2px; margin: 0 auto 24px auto;">&nbsp;</div>
+  <p style="color: #cce4f5; font-size: 19px; font-weight: 300; max-width: 560px; margin: 0 auto; line-height: 1.7;">Choisissez votre espace, s&eacute;lectionnez votre cr&eacute;neau et confirmez votre r&eacute;servation en quelques clics.</p>
+</div>
+
+<!-- SALLE 1 — description -->
+<div style="background: linear-gradient(160deg, #0d2247 0%, #1a3a6c 100%); border-radius: 20px 20px 0 0; padding: 44px 40px 28px 40px; margin-bottom: 0;">
+  <p style="color: #b8d8ee; font-size: 11px; letter-spacing: 4px; text-transform: uppercase; font-weight: 600; margin: 0 0 8px 0;">Espace 01</p>
+  <h2 style="color: #ffffff; font-size: 34px; font-weight: 900; margin: 0 0 16px 0; letter-spacing: -0.5px;">Salle 1</h2>
+  <div style="width: 50px; height: 3px; background: linear-gradient(90deg, #cce4f5, #4a90d9); border-radius: 2px; margin-bottom: 20px;">&nbsp;</div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;">
+    <span style="background: rgba(74,144,217,0.2); color: #cce4f5; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(74,144,217,0.3);">👥 Jusqu'&agrave; XX personnes</span>
+    <span style="background: rgba(74,144,217,0.2); color: #cce4f5; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(74,144,217,0.3);">📺 &Eacute;quipement A</span>
+    <span style="background: rgba(74,144,217,0.2); color: #cce4f5; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(74,144,217,0.3);">📱 Wifi</span>
+  </div>
+  <p style="color: #b8d8ee; font-size: 15px; line-height: 1.7; margin: 0;">Description de la salle 1 &mdash; ajoutez ici les d&eacute;tails, &eacute;quipements et particularit&eacute;s de l'espace.</p>
+</div>
+<!-- SALLE 1 — produit (collé au bloc du dessus) -->
+<div style="background: linear-gradient(160deg, #0d2247 0%, #1a3a6c 100%); border-radius: 0 0 20px 20px; padding: 0 40px 40px 40px; margin-bottom: 10px;">[Product=salle-1]</div>
+
+<!-- SALLE 2 — description -->
+<div style="background-color: #cce4f5; border-radius: 20px 20px 0 0; padding: 44px 40px 28px 40px; margin-bottom: 0;">
+  <p style="color: #2563a8; font-size: 11px; letter-spacing: 4px; text-transform: uppercase; font-weight: bold; margin: 0 0 8px 0;">Espace 02</p>
+  <h2 style="color: #1a3a6c; font-size: 34px; font-weight: 900; margin: 0 0 16px 0; letter-spacing: -0.5px;">Salle 2</h2>
+  <div style="width: 50px; height: 3px; background: linear-gradient(90deg, #1a3a6c, #2563a8); border-radius: 2px; margin-bottom: 20px;">&nbsp;</div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;">
+    <span style="background: rgba(37,99,168,0.12); color: #1a3a6c; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(37,99,168,0.25);">👥 Jusqu'&agrave; XX personnes</span>
+    <span style="background: rgba(37,99,168,0.12); color: #1a3a6c; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(37,99,168,0.25);">📺 &Eacute;quipement B</span>
+    <span style="background: rgba(37,99,168,0.12); color: #1a3a6c; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(37,99,168,0.25);">📱 Wifi</span>
+  </div>
+  <p style="color: #2563a8; font-size: 15px; line-height: 1.7; margin: 0;">Description de la salle 2 &mdash; ajoutez ici les d&eacute;tails, &eacute;quipements et particularit&eacute;s de l'espace.</p>
+</div>
+<!-- SALLE 2 — produit -->
+<div style="background-color: #cce4f5; border-radius: 0 0 20px 20px; padding: 0 40px 40px 40px; margin-bottom: 10px;">[Product=salle-2]</div>
+
+<!-- SALLE 3 — description -->
+<div style="background: linear-gradient(160deg, #0d2247 0%, #1a3a6c 100%); border-radius: 20px 20px 0 0; padding: 44px 40px 28px 40px; margin-bottom: 0;">
+  <p style="color: #b8d8ee; font-size: 11px; letter-spacing: 4px; text-transform: uppercase; font-weight: 600; margin: 0 0 8px 0;">Espace 03</p>
+  <h2 style="color: #ffffff; font-size: 34px; font-weight: 900; margin: 0 0 16px 0; letter-spacing: -0.5px;">Salle 3</h2>
+  <div style="width: 50px; height: 3px; background: linear-gradient(90deg, #cce4f5, #4a90d9); border-radius: 2px; margin-bottom: 20px;">&nbsp;</div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px;">
+    <span style="background: rgba(74,144,217,0.2); color: #cce4f5; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(74,144,217,0.3);">👥 Jusqu'&agrave; XX personnes</span>
+    <span style="background: rgba(74,144,217,0.2); color: #cce4f5; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(74,144,217,0.3);">📺 &Eacute;quipement C</span>
+    <span style="background: rgba(74,144,217,0.2); color: #cce4f5; padding: 5px 14px; border-radius: 50px; font-size: 12px; font-weight: 600; border: 1px solid rgba(74,144,217,0.3);">📱 Wifi</span>
+  </div>
+  <p style="color: #b8d8ee; font-size: 15px; line-height: 1.7; margin: 0;">Description de la salle 3 &mdash; ajoutez ici les d&eacute;tails, &eacute;quipements et particularit&eacute;s de l'espace.</p>
+</div>
+<!-- SALLE 3 — produit -->
+<div style="background: linear-gradient(160deg, #0d2247 0%, #1a3a6c 100%); border-radius: 0 0 20px 20px; padding: 0 40px 40px 40px; margin-bottom: 10px;">[Product=salle-3]</div>
+
+<!-- INFOS PRATIQUES -->
+<div style="background-color: #cce4f5; border-radius: 20px; padding: 40px; margin-bottom: 10px;">
+  <p style="color: #2563a8; font-size: 11px; letter-spacing: 4px; text-transform: uppercase; font-weight: bold; margin-bottom: 16px; text-align: center;">ℹ Infos pratiques</p>
+  <table border="0" width="100%" cellspacing="0" cellpadding="0">
+    <tbody>
+      <tr>
+        <td style="text-align: center; padding: 8px; vertical-align: top;" width="25%">
+          <div style="font-size: 28px; margin-bottom: 8px;">🕐</div>
+          <p style="color: #1a3a6c; font-size: 13px; font-weight: 800; margin: 0 0 4px 0;">Horaires</p>
+          <p style="color: #2563a8; font-size: 12px; margin: 0; line-height: 1.5;">Lun &ndash; Sam<br>08h00 &ndash; 22h00</p>
+        </td>
+        <td style="text-align: center; padding: 8px; vertical-align: top;" width="25%">
+          <div style="font-size: 28px; margin-bottom: 8px;">🔒</div>
+          <p style="color: #1a3a6c; font-size: 13px; font-weight: 800; margin: 0 0 4px 0;">Annulation</p>
+          <p style="color: #2563a8; font-size: 12px; margin: 0; line-height: 1.5;">Gratuite jusqu'&agrave;<br>48h avant</p>
+        </td>
+        <td style="text-align: center; padding: 8px; vertical-align: top;" width="25%">
+          <div style="font-size: 28px; margin-bottom: 8px;">💳</div>
+          <p style="color: #1a3a6c; font-size: 13px; font-weight: 800; margin: 0 0 4px 0;">Paiement</p>
+          <p style="color: #2563a8; font-size: 12px; margin: 0; line-height: 1.5;">Carte, virement<br>ou compte be-BOP</p>
+        </td>
+        <td style="text-align: center; padding: 8px; vertical-align: top;" width="25%">
+          <div style="font-size: 28px; margin-bottom: 8px;">📫</div>
+          <p style="color: #1a3a6c; font-size: 13px; font-weight: 800; margin: 0 0 4px 0;">Confirmation</p>
+          <p style="color: #2563a8; font-size: 12px; margin: 0; line-height: 1.5;">Re&ccedil;u envoy&eacute;<br>par e-mail</p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- CTA -->
+<div style="background: linear-gradient(160deg, #0d2247 0%, #1a3a6c 40%, #2563a8 80%, #4a90d9 100%); border-radius: 20px; padding: 50px 40px; text-align: center;">
+  <div style="font-size: 40px; margin-bottom: 14px;">💬</div>
+  <h2 style="color: #ffffff; font-size: 28px; font-weight: 900; margin: 0 0 12px 0;">Une question avant de r&eacute;server ?</h2>
+  <div style="width: 60px; height: 3px; background: rgba(204,228,245,0.5); border-radius: 2px; margin: 0 auto 20px auto;">&nbsp;</div>
+  <p style="color: #cce4f5; font-size: 15px; max-width: 460px; margin: 0 auto 28px auto; line-height: 1.7;">Notre &eacute;quipe est disponible pour vous aider &agrave; choisir l'espace adapt&eacute; &agrave; votre projet.</p>
+  <a class="btn-contact"
+     style="background-color: #cce4f5; color: #1a3a6c; padding: 14px 40px; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 15px; display: inline-block;"
+     href="contact">Nous contacter &rarr;</a>
+</div>
+
+<!-- ── Dynamic button behaviour ── -->
+<script>
+  document.querySelectorAll('a').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      // Re-trigger animation even on rapid repeated clicks
+      btn.classList.remove('btn-clicking');
+      // Force reflow so the browser resets the animation state
+      void btn.offsetWidth;
+      btn.classList.add('btn-clicking');
+      btn.addEventListener('animationend', function handler() {
+        btn.classList.remove('btn-clicking');
+        btn.removeEventListener('animationend', handler);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
